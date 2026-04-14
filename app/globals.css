@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+:root {
+  --background: #000000;
+  --foreground: #a9a9a9;
+  --brand: #00b490;
+}
+
+html {
+  font-size: 62.5%;
+  scrollbar-width: none; /* Firefox */
+}
+
+body {
+  overflow-y: scroll;
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+::-webkit-scrollbar {
+  display: none;
+}
+
+::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand: var(--brand);
+  --font-sans: var(--font-lato), Arial, Helvetica, sans-serif;
+  --font-heading: var(--font-figtree), sans-serif;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-size: 1.6rem;
+  line-height: 1.625;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.4rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 2.2rem;
+  line-height: 1.3;
+}
+
+@media (min-width: 750px) {
+  h1 {
+    font-size: 3rem;
+  }
+  h2 {
+    font-size: 2.4rem;
+    line-height: 1.5;
+  }
+}
+
+.btn,
+.btn--secondary {
+  @apply inline-block relative bg-brand text-black border-2 border-brand text-[1.4rem] font-bold tracking-[1.5px] uppercase py-[10px] px-[30px] text-center cursor-pointer select-none transition-all duration-100 ease-linear;
+}
+.btn::after,
+.btn--secondary::after {
+  content: '';
+  @apply block absolute top-0 left-0 w-full h-full outline-2 outline-brand outline transition-all duration-100 ease-linear;
+}
+
+.btn--square {
+  @apply w-[50px] h-[50px] p-0 text-center leading-[50px];
+}
+
+.btn-clear {
+  @apply relative bg-transparent border-0 text-[#a9a9a9] transition-opacity duration-150 ease-out cursor-pointer;
+}
+.btn-clear:hover::after,
+.btn-clear::after {
+  outline: 0 !important;
+}
+
+.page-width {
+  @apply max-w-[980px] px-[20px] mx-auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.burger-icon {
+  display: block;
+  height: 2px;
+  width: 16px;
+  left: 50%;
+  margin-left: -8px;
+  background: #00b490;
+  position: absolute;
+  transition: all 0.25s ease-out;
+}
+
+@media (min-width: 750px) {
+  .burger-icon {
+    height: 2px;
+    width: 24px;
+    margin-left: -12px;
+  }
+}
+
+.burger-icon--top {
+  top: 18px;
+}
+
+@media (min-width: 750px) {
+  .burger-icon--top {
+    top: 16px;
+  }
+}
+
+.site-header__navigation--active .burger-icon--top {
+  top: 25px;
+  transform: rotate(45deg);
+}
+
+.burger-icon--mid {
+  top: 24px;
+}
+
+@media (min-width: 750px) {
+  .burger-icon--mid {
+    top: 24px;
+  }
+}
+
+.site-header__navigation--active .burger-icon--mid {
+  opacity: 0;
+}
+
+.burger-icon--bottom {
+  top: 30px;
+}
+
+@media (min-width: 750px) {
+  .burger-icon--bottom {
+    top: 32px;
+  }
+}
+
+.site-header__navigation--active .burger-icon--bottom {
+  top: 25px;
+  transform: rotate(-45deg);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  width: 1px;
+  padding: 0;
+  border: 0;
+}
+
+.icon__fallback-text {
+  position: absolute !important;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  width: 1px;
+  padding: 0;
+  border: 0;
+}
+
+/* Hide scrollbar */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
