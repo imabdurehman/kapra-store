@@ -85,8 +85,8 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
         onClick={onClose}
       />
       <div className="fixed top-0 right-0 h-full w-full md:w-[450px] lg:w-[550px] bg-[#0a0a0a] z-[80] transform transition-transform duration-300 ease-out overflow-hidden flex flex-col">
-        <div className="flex items-center justify-between p-5 border-b border-zinc-800">
-          <h2 className="font-heading text-white text-2xl lg:text-3xl font-bold">Shopping Cart</h2>
+        <div className="flex items-center justify-between p-6 border-b border-zinc-800">
+          <h2 className="font-heading text-white text-2xl font-bold">Shopping Cart</h2>
           <button 
             onClick={onClose}
             className="text-[#2FA084] hover:opacity-80 transition-opacity p-2 cursor-pointer"
@@ -97,15 +97,15 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
           </button>
         </div>
 
-        <div className="flex-1 overflow-y-auto p-5">
+        <div className="flex-1 overflow-y-auto p-6">
           {cartItems.length === 0 ? (
-            <div className="text-center py-16">
-              <p className="text-zinc-400 text-xl lg:text-2xl">Your cart is empty</p>
+            <div className="text-center py-20">
+              <p className="text-zinc-400 text-xl">Your cart is empty</p>
             </div>
           ) : (
             <div className="space-y-5">
               {cartItems.map((item) => (
-                <div key={item.id} className="flex gap-5 bg-[#1a1a1a] p-4">
+                <div key={item.id} className="flex gap-4 bg-[#1a1a1a] p-4">
                   <div className="w-24 h-24 flex-shrink-0 bg-zinc-800">
                     <img 
                       src={item.image} 
@@ -114,22 +114,22 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
                     />
                   </div>
                   <div className="flex-1 min-w-0">
-                    <h3 className="font-heading text-white text-lg lg:text-xl truncate">{item.title}</h3>
+                    <h3 className="font-heading text-white text-xl truncate">{item.title}</h3>
                     {item.size && (
-                      <p className="text-zinc-500 text-sm lg:text-base">Size: {item.size}</p>
+                      <p className="text-zinc-500 text-base">Size: {item.size}</p>
                     )}
-                    <p className="text-[#2FA084] text-lg lg:text-xl">{item.price}</p>
+                    <p className="text-[#2FA084] text-xl">{item.price}</p>
                     <div className="flex items-center gap-3 mt-3">
                       <button 
                         onClick={() => updateQuantity(item.id, -1)}
-                        className="w-8 h-8 border border-zinc-700 text-white hover:border-white transition-colors cursor-pointer flex items-center justify-center text-lg"
+                        className="w-10 h-10 border border-zinc-700 text-white hover:border-white transition-colors cursor-pointer flex items-center justify-center text-xl"
                       >
                         -
                       </button>
-                      <span className="text-white text-base lg:text-lg w-8 text-center">{item.quantity}</span>
+                      <span className="text-white text-lg w-8 text-center">{item.quantity}</span>
                       <button 
                         onClick={() => updateQuantity(item.id, 1)}
-                        className="w-8 h-8 border border-zinc-700 text-white hover:border-white transition-colors cursor-pointer flex items-center justify-center text-lg"
+                        className="w-10 h-10 border border-zinc-700 text-white hover:border-white transition-colors cursor-pointer flex items-center justify-center text-xl"
                       >
                         +
                       </button>
@@ -150,12 +150,12 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
         </div>
 
         {cartItems.length > 0 && (
-          <div className="border-t border-zinc-800 p-5 space-y-4">
+          <div className="border-t border-zinc-800 p-6 space-y-4">
             <div className="flex justify-between items-center">
-              <span className="text-white text-xl lg:text-2xl">Total</span>
-              <span className="text-[#2FA084] text-2xl lg:text-3xl font-bold">Rs.{total.toLocaleString()}</span>
+              <span className="text-white text-xl">Total</span>
+              <span className="text-[#2FA084] text-2xl font-bold">Rs.{total.toLocaleString()}</span>
             </div>
-            <button className="font-heading bg-[#2FA084] text-black py-4 px-6 w-full font-bold hover:opacity-80 transition-opacity cursor-pointer text-lg lg:text-xl">
+            <button className="font-heading bg-[#2FA084] text-black py-4 px-6 w-full font-bold hover:opacity-80 transition-opacity cursor-pointer text-xl">
               Checkout
             </button>
           </div>
