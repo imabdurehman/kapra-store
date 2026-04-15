@@ -15,7 +15,7 @@ const lato = Lato({
 });
 
 export const metadata: Metadata = {
-  title: "Kapra Store",
+  title: "ＫＡＰڑا",
   description: "Welcome to the grey area between fashion and streetwear.",
 };
 
@@ -32,7 +32,13 @@ export default function RootLayout({
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="shortcut icon" href="/favicon.svg" />
-        <title>ＫＡＰڑا</title>
+        <link rel="apple-touch-icon" href="/favicon.svg" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+        <meta name="apple-mobile-web-app-title" content="ＫＡＰڑا" />
+        <meta name="application-name" content="ＫＡＰڑا" />
+        <meta name="theme-color" content="#000000" />
       </head>
       <body className="antialiased min-h-screen flex flex-col font-sans bg-black text-[#a9a9a9]">
         {children}
