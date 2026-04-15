@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export default function OurStory() {
   return (
-    <section className="relative w-full h-[50vh] md:h-screen overflow-hidden my-0 mb-4 md:mb-0">
+    <section className="relative w-full h-[50vh] md:h-screen overflow-hidden my-0 mb-16 md:mb-0">
       <Link href="/collections/all" className="absolute inset-0 z-0 cursor-pointer">
         <img
           src="/img/h7.avif"
