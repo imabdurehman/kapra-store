@@ -29,6 +29,11 @@ export default function RootLayout({
       lang="en"
       className={`${figtree.variable} ${lato.variable}`}
     >
+      <head>
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="shortcut icon" href="/favicon.svg" />
+        <title>ＫＡＰڑا</title>
+      </head>
       <body className="antialiased min-h-screen flex flex-col font-sans bg-black text-[#a9a9a9]">
         {children}
       </body>
