@@ -5,7 +5,7 @@ export default function ContactPage() {
   return (
     <>
       <Navbar />
-      <main className="min-h-screen bg-black text-white pt-24 flex items-center">
+      <main className="min-h-screen bg-black text-white pt-12 md:pt-24 flex items-center md:items-start justify-center md:justify-start">
         <div className="px-6 md:px-12 py-20 max-w-lg mx-auto w-full">
           <h1 className="text-4xl font-bold mb-8 text-[#00b490]">Get in touch</h1>
           <p className="text-zinc-400 leading-relaxed mb-8">

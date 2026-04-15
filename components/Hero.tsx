@@ -45,7 +45,7 @@ export default function Hero() {
       </div>
 
       {/* Overlay Content */}
-      <div className="relative z-10 text-center flex flex-col items-center justify-center px-4 w-full h-full max-w-[980px] mx-auto pt-[40%] md:pt-[20%]">
+      <div className="relative z-10 text-center flex flex-col items-center justify-center px-4 w-full h-full max-w-[980px] mx-auto pt-[45%] md:pt-[20%]">
         <h2 className="text-white font-heading text-[2.5rem] md:text-[5rem] font-bold uppercase tracking-[2px] leading-tight mb-6">
           Coming Soon...
         </h2>
